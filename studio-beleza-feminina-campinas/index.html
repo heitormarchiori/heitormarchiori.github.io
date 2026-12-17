@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Studio Beleza Feminina — Salão de Beleza e Estética em Centro, Campinas - SP</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-primary: #FAF8F5;
+      --bg-secondary: #F2EBE7;
+      --surface-alt: #F6F2EE;
+      --accent-color: #9A5B4A;
+      --text-primary: #292524;
+      --text-secondary: #57534E;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      padding-bottom: 84px;
+    }
+
+    h1, h2, h3, h4, h5, h6,
+    .brand-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 700;
+      font-style: normal;
+      letter-spacing: -0.01em;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1020px;
+      margin: 0 auto;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+
+    /* Barra fixa discreta no topo */
+    .demo-bar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: var(--bg-secondary);
+      border-bottom: 1px solid color-mix(in srgb, var(--text-primary) 10%, transparent);
+      padding: 8px 16px;
+      text-align: center;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.015em;
+      color: var(--text-secondary);
+    }
+
+    .demo-bar strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    /* Header clean */
+    .site-header {
+      background-color: var(--bg-primary);
+      border-bottom: 1px solid color-mix(in srgb, var(--text-primary) 8%, transparent);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 66px;
+    }
+
+    .brand-title {
+      font-size: 23px;
+      font-weight: 600;
+      line-height: 1.1;
+      color: var(--text-primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-emblem {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background-color: var(--bg-secondary);
+      border: 1px solid color-mix(in srgb, var(--accent-color) 30%, transparent);
+      color: var(--accent-color);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .header-link {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--accent-color);
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid color-mix(in srgb, var(--accent-color) 30%, transparent);
+      transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+      white-space: nowrap;
+    }
+
+    .header-link:hover {
+      background-color: var(--accent-color);
+      color: var(--bg-primary);
+      border-color: var(--accent-color);
+    }
+
+    /* Botoes */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      border-radius: 8px;
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 1.2;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color 200ms ease, border-color 200ms ease, transform 180ms ease, color 200ms ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      width: 100%;
+      padding: 15px 22px;
+      font-size: 15px;
+      font-weight: 600;
+      background-color: var(--accent-color);
+      color: var(--bg-primary);
+    }
+
+    .btn-primary:hover {
+      background-color: color-mix(in srgb, var(--accent-color) 88%, var(--text-primary));
+    }
+
+    .btn-secondary {
+      width: 100%;
+      padding: 14px 20px;
+      font-size: 14px;
+      font-weight: 500;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      border-color: color-mix(in srgb, var(--text-primary) 16%, transparent);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-secondary);
+      border-color: color-mix(in srgb, var(--accent-color) 45%, transparent);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 40px 0 46px;
+      border-bottom: 1px solid color-mix(in srgb, var(--text-primary) 8%, transparent);
+    }
+
+    .hero-location {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      background-color: var(--bg-secondary);
+      color: var(--accent-color);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      margin-bottom: 20px;
+    }
+
+    .hero-title {
+      font-size: clamp(36px, 9.2vw, 54px);
+      font-weight: 600;
+      line-height: 1.06;
+      color: var(--text-primary);
+      margin-bottom: 16px;
+      max-width: 15ch;
+    }
+
+    .hero-subtitle {
+      font-size: 15.5px;
+      line-height: 1.65;
+      color: var(--text-secondary);
+      max-width: 48ch;
+      margin-bottom: 28px;
+    }
+
+    .hero-cta-wrap {
+      max-width: 380px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .hero-note {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    /* Secoes gerais */
+    .section {
+      padding: 44px 0;
+      border-bottom: 1px solid color-mix(in srgb, var(--text-primary) 8%, transparent);
+    }
+
+    .section-header {
+      margin-bottom: 24px;
+    }
+
+    .section-kicker {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      color: var(--accent-color);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: clamp(28px, 7vw, 38px);
+      font-weight: 600;
+      line-height: 1.12;
+      color: var(--text-primary);
+    }
+
+    /* Prova Social Google */
+    .google-badge-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid color-mix(in srgb, var(--text-primary) 8%, transparent);
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .stars-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: var(--accent-color);
+    }
+
+    .google-rating-label {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .review-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid color-mix(in srgb, var(--text-primary) 7%, transparent);
+      border-radius: 8px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      transition: transform 220ms ease, border-color 220ms ease;
+    }
+
+    .review-card:hover {
+      transform: translateY(-2px);
+      border-color: color-mix(in srgb, var(--accent-color) 35%, transparent);
+    }
+
+    .review-text {
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: var(--text-primary);
+    }
+
+    .review-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid color-mix(in srgb, var(--text-primary) 8%, transparent);
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    .review-author {
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    /* Especialidades / Servicos */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .service-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid color-mix(in srgb, var(--text-primary) 7%, transparent);
+      border-radius: 8px;
+      padding: 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      transition: transform 220ms ease, border-color 220ms ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-2px);
+      border-color: color-mix(in srgb, var(--accent-color) 40%, transparent);
+    }
+
+    .service-icon-box {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background-color: var(--bg-primary);
+      border: 1px solid color-mix(in srgb, var(--accent-color) 25%, transparent);
+      color: var(--accent-color);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .service-content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .service-name {
+      font-size: 21px;
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .service-desc {
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--text-secondary);
+    }
+
+    /* Nosso Espaco */
+    .space-container {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      min-height: 220px;
+      background-color: var(--bg-secondary);
+      border: 1px solid color-mix(in srgb, var(--text-primary) 10%, transparent);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .space-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .space-fallback {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 28px 22px;
+      gap: 12px;
+      background-color: var(--bg-secondary);
+    }
+
+    .space-fallback-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      border: 1px dashed color-mix(in srgb, var(--accent-color) 55%, transparent);
+      background-color: var(--bg-primary);
+      color: var(--accent-color);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .space-fallback-text {
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+      max-width: 34ch;
+    }
+
+    .space-fallback-text strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .space-container.has-photo .space-fallback {
+      display: none;
+    }
+
+    .space-container:not(.has-photo) .space-photo {
+      display: none;
+    }
+
+    /* Onde Estamos */
+    .location-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid color-mix(in srgb, var(--text-primary) 8%, transparent);
+      border-radius: 8px;
+      padding: 22px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .location-details {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .detail-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .detail-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background-color: var(--bg-primary);
+      border: 1px solid color-mix(in srgb, var(--text-primary) 8%, transparent);
+      color: var(--accent-color);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .detail-label {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-secondary);
+      margin-bottom: 3px;
+    }
+
+    .detail-value {
+      font-size: 14.5px;
+      line-height: 1.5;
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .location-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-top: 4px;
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 28px 0 14px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    /* Botao flutuante discreto do WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 45;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 15px;
+      border-radius: 8px;
+      background-color: var(--accent-color);
+      color: var(--bg-primary);
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px color-mix(in srgb, var(--text-primary) 18%, transparent);
+      transition: transform 200ms ease, background-color 200ms ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: translateY(-2px);
+      background-color: color-mix(in srgb, var(--accent-color) 88%, var(--text-primary));
+    }
+
+    /* Fade-up suave ao rolar */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 520ms ease, transform 520ms ease;
+    }
+
+    .fade-up.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .fade-up {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .btn,
+      .review-card,
+      .service-card,
+      .whatsapp-float {
+        transition: none;
+      }
+    }
+
+    /* Tablet e Desktop */
+    @media (min-width: 640px) {
+      .hero {
+        padding: 64px 0 68px;
+      }
+
+      .section {
+        padding: 60px 0;
+      }
+
+      .google-badge-card {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .reviews-grid,
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+
+      .location-actions {
+        flex-direction: row;
+      }
+
+      .location-actions .btn {
+        width: auto;
+        flex: 1;
+      }
+    }
+  </style>
+
+  <style id="ajustes-6030">
+    /* 60-30-10: secoes alternadas usam a superficie (30%) com tom da marca */
+    .demo-bar{background-color:color-mix(in srgb,var(--bg-secondary) 78%,transparent)!important;
+      -webkit-backdrop-filter:saturate(140%) blur(10px);backdrop-filter:saturate(140%) blur(10px)}
+    main > section.section:nth-of-type(odd){background-color:var(--surface-alt)}
+    main > section.section:nth-of-type(odd) [class*="-card"],
+    main > section.section:nth-of-type(odd) .google-summary{background-color:var(--bg-primary)}
+    .hero{position:relative}
+    .hero::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:72px;background:var(--accent-color);
+      margin-left:max(20px,calc((100% - 1040px)/2 + 20px));border-radius:4px}
+    h1,h2,h3,h4,h5,h6{font-style:normal!important;user-select:none;-webkit-user-select:none}
+    /* animacoes leves */
+    @keyframes heroIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    .hero .container > *{animation:heroIn 560ms cubic-bezier(.2,.7,.2,1) both}
+    .hero .container > *:nth-child(2){animation-delay:80ms}
+    .hero .container > *:nth-child(3){animation-delay:160ms}
+    .hero .container > *:nth-child(4){animation-delay:240ms}
+    .stagger > *{opacity:0;transform:translateY(12px);transition:opacity 480ms ease,transform 480ms ease,border-color 180ms ease,box-shadow 220ms ease}
+    .is-visible .stagger > *, .stagger.is-on > *{opacity:1;transform:none}
+    .review-card,.service-card{transition:transform 220ms ease,box-shadow 220ms ease,border-color 180ms ease}
+    .review-card:hover,.service-card:hover{transform:translateY(-3px);box-shadow:0 10px 26px color-mix(in srgb,var(--text-primary) 10%,transparent)}
+    .btn-primary,.whatsapp-float{transition:transform 180ms ease,background-color 180ms ease,box-shadow 220ms ease}
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px color-mix(in srgb,var(--accent-color) 30%,transparent)}
+    @keyframes waIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+    .whatsapp-float{animation:waIn 420ms ease 900ms both}
+    .horario-linhas{display:block}
+    @media (prefers-reduced-motion:reduce){
+      .hero .container > *,.whatsapp-float{animation:none}
+      .stagger > *{opacity:1;transform:none;transition:none}
+      .review-card:hover,.service-card:hover,.btn-primary:hover{transform:none}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Barra fixa discreta no topo -->
+  <div class="demo-bar" role="status">
+    Prévia exclusiva desenvolvida para <strong>Studio Beleza Feminina</strong> • Versão de Demonstração
+  </div>
+
+  <!-- 1. Header clean -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand-title" aria-label="Studio Beleza Feminina">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4L12 3z"></path>
+          </svg>
+        </span>
+        <span>Studio Beleza Feminina</span>
+      </a>
+
+      <a href="https://wa.me/5519998051391?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" class="header-link">
+        Agendar horário
+      </a>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- 2. Hero Section acolhedora -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-location">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span>Centro, Campinas - SP</span>
+        </div>
+
+        <h1 class="hero-title">Beleza com calma, técnica e cuidado em cada detalhe.</h1>
+        <p class="hero-subtitle">Salão de beleza em Centro, Campinas, com nota 5,0 no Google. Fale com a equipe e agende seu horário pelo WhatsApp.</p>
+
+        <div class="hero-cta-wrap">
+          <a href="https://wa.me/5519998051391?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            <span>Agendar Horário pelo WhatsApp</span>
+          </a>
+
+          <p class="hero-note">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <span>Atendimento personalizado em Centro</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Prova Social Google -->
+    <section class="section fade-up" aria-labelledby="titulo-prova-social">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Reconhecimento</span>
+          <h2 id="titulo-prova-social" class="section-title">Experiências reais das nossas clientes</h2>
+        </div>
+
+        <div class="google-badge-card">
+          <div class="stars-group" aria-label="5 de 5 estrelas">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="google-rating-label">&#9733; 5,0 no Google (109 avaliações)</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <p class="review-text">“Experiência maravilhosa cabeleleira Juliana tem uma mão superleve, muito delicada e cuidadosa! Atendimento maravilhoso, profissional muito atenciosa e um trabalho impecável. Amei o resultado! Super indico!”</p>
+            <div class="review-meta">
+              <span class="review-author">Eliane</span>
+              <span>Avaliação no Google</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <p class="review-text">“Amei muito o atendimento, fiz mechas e corte com a Ana e fiquei apaixonada. O ambiente é agradável, profissionais excelentes e muito atenciosas. Usam produtos profissionais e são os melhores do mercado. Fui por indicação e valeu mto a pena, já virei cliente”</p>
+            <div class="review-meta">
+              <span class="review-author">Marcela</span>
+              <span>Avaliação no Google</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Especialidades -->
+    
+
+    <!-- 5. Nosso Espaco -->
+    <section class="section fade-up" id="espaco" aria-labelledby="titulo-espaco">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Nosso Espaço</span>
+          <h2 id="titulo-espaco" class="section-title">Um refúgio de bem-estar no Centro</h2>
+        </div>
+
+        <div class="space-container" id="spaceContainer">
+          <img
+            id="spacePhoto"
+            class="space-photo"
+            src=""
+            alt="Ambiente interno do Studio Beleza Feminina"
+            loading="lazy"
+          >
+          <div class="space-fallback" aria-live="polite">
+            <span class="space-fallback-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                <polyline points="21 15 16 10 5 21"></polyline>
+              </svg>
+            </span>
+            <p class="space-fallback-text">
+              Espaço reservado para fotos do ambiente da <strong>Studio Beleza Feminina</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Onde Estamos -->
+    <section class="section fade-up" id="onde-estamos" aria-labelledby="titulo-onde-estamos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Onde Estamos</span>
+          <h2 id="titulo-onde-estamos" class="section-title">Agende sua visita</h2>
+        </div>
+
+        <div class="location-card">
+          <div class="location-details">
+            <div class="detail-row">
+              <span class="detail-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <div>
+                <span class="detail-label">Endereço</span>
+                <p class="detail-value">Rua Barão de Jaguara, 936 - Sl 9B - Centro, Campinas - SP, 13015-001</p>
+              </div>
+            </div>
+
+            <div class="detail-row">
+              <span class="detail-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </span>
+              <div>
+                <span class="detail-label">Horários de Atendimento</span>
+                <p class="detail-value">Ter-Sex 09:00–19:00<br>Sáb 08:00–17:00<br>Dom-Seg Fechado</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="location-actions">
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Studio%20Beleza%20Feminina%2C%20Rua%20Bar%C3%A3o%20de%20Jaguara%2C%20936%20-%20Sl%209B%20-%20Centro%2C%20Campinas%20-%20SP%2C%2013015-001" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+              </svg>
+              <span>Ver Rota no Google Maps</span>
+            </a>
+
+            <a href="https://wa.me/5519998051391?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              <span>Agendar Horário pelo WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Studio Beleza Feminina • Centro, Campinas - SP</p>
+    </div>
+  </footer>
+
+  <!-- 7. Botao flutuante discreto do WhatsApp -->
+  <a
+    href="https://wa.me/5519998051391?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Agendar horário pelo WhatsApp"
+  >
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      // Fallback elegante para a foto do ambiente
+      var container = document.getElementById('spaceContainer');
+      var photo = document.getElementById('spacePhoto');
+
+      if (container && photo) {
+        var rawSrc = (photo.getAttribute('src') || '').trim();
+        var isPlaceholder = !rawSrc || rawSrc.indexOf('{{') !== -1;
+
+        if (isPlaceholder) {
+          container.classList.remove('has-photo');
+        } else {
+          photo.addEventListener('load', function () {
+            if (photo.naturalWidth > 0) {
+              container.classList.add('has-photo');
+            }
+          });
+          photo.addEventListener('error', function () {
+            container.classList.remove('has-photo');
+          });
+          if (photo.complete && photo.naturalWidth > 0) {
+            container.classList.add('has-photo');
+          }
+        }
+      }
+
+      // Fade-up suave com IntersectionObserver
+      var items = document.querySelectorAll('.fade-up');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(
+          function (entries, obs) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -24px 0px' }
+        );
+
+        items.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        items.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+    })();
+  </script>
+
+  <script>
+    (function(){
+      document.querySelectorAll('.reviews-grid,.services-grid').forEach(function(g){
+        g.classList.add('stagger');
+        Array.prototype.forEach.call(g.children,function(el,i){el.style.transitionDelay=(i*90)+'ms';});
+        if(!('IntersectionObserver' in window)){g.classList.add('is-on');return;}
+        new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){g.classList.add('is-on');o.disconnect();}});},{threshold:0.1}).observe(g);
+      });
+    })();
+  </script>
+</body>
+</html>
