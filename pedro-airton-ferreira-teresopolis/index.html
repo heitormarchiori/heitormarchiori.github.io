@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Pedro Airton Ferreira — Odontologia em Agriões, Teresópolis - RJ</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-primary: #F8FAFC;
+      --bg-secondary: #E5EFF1;
+      --surface-alt: #EFF5F6;
+      --accent-color: #0F766E;
+      --text-primary: #0F172A;
+      --text-secondary: #475569;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      padding-bottom: 84px;
+    }
+
+    h1, h2, h3, h4, h5, h6,
+    .clinic-brand {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-weight: 700;
+      font-style: normal;
+      letter-spacing: -0.02em;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+
+    /* Barra fixa discreta no topo */
+    .demo-bar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: var(--bg-secondary);
+      border-bottom: 1px solid color-mix(in srgb, var(--text-primary) 10%, transparent);
+      padding: 8px 16px;
+      text-align: center;
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    .demo-bar strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    /* Header profissional */
+    .site-header {
+      background-color: var(--bg-primary);
+      border-bottom: 1px solid color-mix(in srgb, var(--text-primary) 8%, transparent);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 66px;
+    }
+
+    .clinic-brand {
+      font-size: 17px;
+      line-height: 1.2;
+      color: var(--text-primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .clinic-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 6px;
+      background-color: var(--bg-secondary);
+      border: 1px solid color-mix(in srgb, var(--accent-color) 28%, transparent);
+      color: var(--accent-color);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* Botoes */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-radius: 6px;
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 14px;
+      line-height: 1.2;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color 180ms ease, border-color 180ms ease, transform 140ms ease, color 180ms ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px) scale(0.99);
+    }
+
+    .btn-header {
+      padding: 9px 13px;
+      font-size: 13px;
+      background-color: var(--bg-secondary);
+      color: var(--accent-color);
+      border-color: color-mix(in srgb, var(--accent-color) 25%, transparent);
+      white-space: nowrap;
+    }
+
+    .btn-header:hover {
+      background-color: var(--accent-color);
+      color: var(--bg-primary);
+      border-color: var(--accent-color);
+    }
+
+    .btn-primary {
+      width: 100%;
+      padding: 15px 22px;
+      font-size: 15px;
+      background-color: var(--accent-color);
+      color: var(--bg-primary);
+    }
+
+    .btn-primary:hover {
+      background-color: color-mix(in srgb, var(--accent-color) 88%, var(--text-primary));
+    }
+
+    .btn-secondary {
+      width: 100%;
+      padding: 14px 20px;
+      font-size: 14px;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      border-color: color-mix(in srgb, var(--text-primary) 16%, transparent);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-secondary);
+      border-color: color-mix(in srgb, var(--accent-color) 40%, transparent);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 36px 0 44px;
+      border-bottom: 1px solid color-mix(in srgb, var(--text-primary) 8%, transparent);
+    }
+
+    .hero-location {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 6px;
+      background-color: var(--bg-secondary);
+      border: 1px solid color-mix(in srgb, var(--accent-color) 22%, transparent);
+      color: var(--accent-color);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .hero-title {
+      font-size: clamp(29px, 7.6vw, 44px);
+      line-height: 1.12;
+      color: var(--text-primary);
+      margin-bottom: 14px;
+      max-width: 18ch;
+    }
+
+    .hero-subtitle {
+      font-size: 15.5px;
+      line-height: 1.65;
+      color: var(--text-secondary);
+      max-width: 50ch;
+      margin-bottom: 26px;
+    }
+
+    .hero-cta-block {
+      max-width: 390px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .hero-trust-note {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    .hero-trust-note svg {
+      color: var(--accent-color);
+      flex-shrink: 0;
+    }
+
+    /* Secoes gerais */
+    .section {
+      padding: 42px 0;
+      border-bottom: 1px solid color-mix(in srgb, var(--text-primary) 8%, transparent);
+    }
+
+    .section-header {
+      margin-bottom: 22px;
+    }
+
+    .section-eyebrow {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-color);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: clamp(23px, 5.8vw, 31px);
+      line-height: 1.18;
+      color: var(--text-primary);
+    }
+
+    /* Reputacao no Google */
+    .google-summary-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid color-mix(in srgb, var(--text-primary) 8%, transparent);
+      border-radius: 6px;
+      padding: 16px 18px;
+      margin-bottom: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .stars-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: var(--accent-color);
+    }
+
+    .google-score {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .review-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid color-mix(in srgb, var(--text-primary) 7%, transparent);
+      border-radius: 6px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .review-text {
+      font-size: 14px;
+      line-height: 1.65;
+      color: var(--text-primary);
+    }
+
+    .review-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid color-mix(in srgb, var(--text-primary) 8%, transparent);
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    .review-author {
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    /* Tratamentos e Especialidades */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .service-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid color-mix(in srgb, var(--text-primary) 7%, transparent);
+      border-radius: 6px;
+      padding: 18px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      transition: border-color 180ms ease;
+    }
+
+    .service-card:hover {
+      border-color: color-mix(in srgb, var(--accent-color) 40%, transparent);
+    }
+
+    .service-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 6px;
+      background-color: var(--bg-primary);
+      border: 1px solid color-mix(in srgb, var(--accent-color) 25%, transparent);
+      color: var(--accent-color);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .service-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .service-name {
+      font-size: 17px;
+      line-height: 1.25;
+      color: var(--text-primary);
+      margin-bottom: 5px;
+    }
+
+    .service-desc {
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+    }
+
+    /* Estrutura da Clinica */
+    .clinic-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      min-height: 220px;
+      background-color: var(--bg-secondary);
+      border: 1px solid color-mix(in srgb, var(--text-primary) 10%, transparent);
+      border-radius: 6px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .clinic-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .clinic-fallback {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 28px 22px;
+      gap: 12px;
+      background-color: var(--bg-secondary);
+    }
+
+    .clinic-fallback-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 6px;
+      border: 1px dashed color-mix(in srgb, var(--accent-color) 45%, transparent);
+      background-color: var(--bg-primary);
+      color: var(--accent-color);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .clinic-fallback-text {
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+      max-width: 34ch;
+    }
+
+    .clinic-fallback-text strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .clinic-frame.has-photo .clinic-fallback {
+      display: none;
+    }
+
+    .clinic-frame:not(.has-photo) .clinic-photo {
+      display: none;
+    }
+
+    /* Localizacao e Atendimento */
+    .location-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid color-mix(in srgb, var(--text-primary) 8%, transparent);
+      border-radius: 6px;
+      padding: 20px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .location-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .location-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .location-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 6px;
+      background-color: var(--bg-primary);
+      border: 1px solid color-mix(in srgb, var(--text-primary) 8%, transparent);
+      color: var(--accent-color);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .location-label {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-secondary);
+      margin-bottom: 3px;
+    }
+
+    .location-value {
+      font-size: 14.5px;
+      line-height: 1.5;
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .location-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-top: 4px;
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 28px 0 14px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    /* Botao flutuante discreto do WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 45;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 15px;
+      border-radius: 6px;
+      background-color: var(--accent-color);
+      color: var(--bg-primary);
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 8px 22px color-mix(in srgb, var(--text-primary) 18%, transparent);
+      transition: transform 180ms ease, background-color 180ms ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: translateY(-2px);
+      background-color: color-mix(in srgb, var(--accent-color) 88%, var(--text-primary));
+    }
+
+    .whatsapp-float:active {
+      transform: translateY(0) scale(0.98);
+    }
+
+    /* Scroll reveal suave */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 440ms ease, transform 440ms ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .btn,
+      .service-card,
+      .whatsapp-float {
+        transition: none;
+      }
+    }
+
+    /* Tablet e Desktop */
+    @media (min-width: 640px) {
+      .hero {
+        padding: 58px 0 64px;
+      }
+
+      .section {
+        padding: 56px 0;
+      }
+
+      .google-summary-card {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .reviews-grid,
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+
+      .location-actions {
+        flex-direction: row;
+      }
+
+      .location-actions .btn {
+        width: auto;
+        flex: 1;
+      }
+    }
+  </style>
+
+  <style id="ajustes-6030">
+    /* 60-30-10: secoes alternadas usam a superficie (30%) com tom da marca */
+    .demo-bar{background-color:color-mix(in srgb,var(--bg-secondary) 78%,transparent)!important;
+      -webkit-backdrop-filter:saturate(140%) blur(10px);backdrop-filter:saturate(140%) blur(10px)}
+    main > section.section:nth-of-type(odd){background-color:var(--surface-alt)}
+    main > section.section:nth-of-type(odd) [class*="-card"],
+    main > section.section:nth-of-type(odd) .google-summary{background-color:var(--bg-primary)}
+    .hero{position:relative}
+    .hero::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:72px;background:var(--accent-color);
+      margin-left:max(20px,calc((100% - 1040px)/2 + 20px));border-radius:4px}
+    h1,h2,h3,h4,h5,h6{font-style:normal!important;user-select:none;-webkit-user-select:none}
+    /* animacoes leves */
+    @keyframes heroIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    .hero .container > *{animation:heroIn 560ms cubic-bezier(.2,.7,.2,1) both}
+    .hero .container > *:nth-child(2){animation-delay:80ms}
+    .hero .container > *:nth-child(3){animation-delay:160ms}
+    .hero .container > *:nth-child(4){animation-delay:240ms}
+    .stagger > *{opacity:0;transform:translateY(12px);transition:opacity 480ms ease,transform 480ms ease,border-color 180ms ease,box-shadow 220ms ease}
+    .is-visible .stagger > *, .stagger.is-on > *{opacity:1;transform:none}
+    .review-card,.service-card{transition:transform 220ms ease,box-shadow 220ms ease,border-color 180ms ease}
+    .review-card:hover,.service-card:hover{transform:translateY(-3px);box-shadow:0 10px 26px color-mix(in srgb,var(--text-primary) 10%,transparent)}
+    .btn-primary,.whatsapp-float{transition:transform 180ms ease,background-color 180ms ease,box-shadow 220ms ease}
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px color-mix(in srgb,var(--accent-color) 30%,transparent)}
+    @keyframes waIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+    .whatsapp-float{animation:waIn 420ms ease 900ms both}
+    .horario-linhas{display:block}
+    @media (prefers-reduced-motion:reduce){
+      .hero .container > *,.whatsapp-float{animation:none}
+      .stagger > *{opacity:1;transform:none;transition:none}
+      .review-card:hover,.service-card:hover,.btn-primary:hover{transform:none}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Barra fixa discreta no topo -->
+  <div class="demo-bar" role="status">
+    Prévia exclusiva desenvolvida para <strong>Pedro Airton Ferreira</strong> • Versão de Demonstração
+  </div>
+
+  <!-- 1. Header profissional -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#topo" class="clinic-brand" aria-label="Pedro Airton Ferreira">
+        <span class="clinic-mark" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 3c-2.5 0-4 2-4 4.8 0 2.7 1.2 4.4 2 6.8.6 1.8 1.2 5.4 2.6 5.4 1.2 0 1.6-2.8 2.4-4.5.4-.9 1.1-1.5 2-1.5s1.6.6 2 1.5c.8 1.7 1.2 4.5 2.4 4.5 1.4 0 2-3.6 2.6-5.4.8-2.4 2-4.1 2-6.8C21 5 19.5 3 17 3c-1.8 0-3 .9-5 .9S8.8 3 7 3z"></path>
+          </svg>
+        </span>
+        <span>Pedro Airton Ferreira</span>
+      </a>
+
+      <a href="https://wa.me/5521980052915?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" class="btn btn-header">
+        Agendar Avaliação
+      </a>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- 2. Hero Section focada em clareza e confianca -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-location">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span>Agriões • Teresópolis - RJ</span>
+        </div>
+
+        <h1 class="hero-title">Odontologia humana, segura e sem pressa para cuidar do seu sorriso.</h1>
+        <p class="hero-subtitle">Clínica odontológica em Agriões, Teresópolis, com nota 5,0 no Google. Agende sua avaliação de forma rápida pelo WhatsApp.</p>
+
+        <div class="hero-cta-block">
+          <a href="https://wa.me/5521980052915?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            <span>Agendar Avaliação pelo WhatsApp</span>
+          </a>
+
+          <p class="hero-trust-note">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <polyline points="9 12 11 14 15 10"></polyline>
+            </svg>
+            <span>Atendimento acolhedor com hora marcada em Agriões</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Reputacao no Google -->
+    <section class="section reveal" aria-labelledby="titulo-reputacao">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Confiança dos Pacientes</span>
+          <h2 id="titulo-reputacao" class="section-title">Reputação no Google</h2>
+        </div>
+
+        <div class="google-summary-card">
+          <div class="stars-row" aria-label="5 de 5 estrelas">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="google-score">&#9733; 5,0 de 5 no Google</p>
+        </div>
+
+        
+      </div>
+    </section>
+
+    <!-- 4. Tratamentos e Especialidades -->
+    
+
+    <!-- 5. Estrutura da Clinica -->
+    <section class="section reveal" id="estrutura" aria-labelledby="titulo-estrutura">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Estrutura da Clínica</span>
+          <h2 id="titulo-estrutura" class="section-title">Consultório preparado para o seu conforto</h2>
+        </div>
+
+        <div class="clinic-frame" id="clinicFrame">
+          <img
+            id="clinicPhoto"
+            class="clinic-photo"
+            src=""
+            alt="Estrutura interna da clínica Pedro Airton Ferreira"
+            loading="lazy"
+          >
+          <div class="clinic-fallback" aria-live="polite">
+            <span class="clinic-fallback-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                <polyline points="21 15 16 10 5 21"></polyline>
+              </svg>
+            </span>
+            <p class="clinic-fallback-text">
+              Espaço reservado para fotos do consultório <strong>Pedro Airton Ferreira</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Localizacao e Atendimento -->
+    <section class="section reveal" id="localizacao" aria-labelledby="titulo-localizacao">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Localização e Atendimento</span>
+          <h2 id="titulo-localizacao" class="section-title">Como chegar até nós</h2>
+        </div>
+
+        <div class="location-card">
+          <div class="location-list">
+            <div class="location-item">
+              <span class="location-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <div>
+                <span class="location-label">Endereço</span>
+                <p class="location-value">Av. Feliciano Sodré, 300 - Agriões, Teresópolis - RJ, 25963-081</p>
+              </div>
+            </div>
+
+            <div class="location-item">
+              <span class="location-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </span>
+              <div>
+                <span class="location-label">Horário de Atendimento</span>
+                <p class="location-value">Não informado</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="location-actions">
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Pedro%20Airton%20Ferreira%2C%20Av.%20Feliciano%20Sodr%C3%A9%2C%20300%20-%20Agri%C3%B5es%2C%20Teres%C3%B3polis%20-%20RJ%2C%2025963-081" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+              </svg>
+              <span>Traçar Rota no Google Maps</span>
+            </a>
+
+            <a href="https://wa.me/5521980052915?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              <span>Agendar Avaliação pelo WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Pedro Airton Ferreira • Agriões, Teresópolis - RJ</p>
+    </div>
+  </footer>
+
+  <!-- 7. Botao flutuante discreto do WhatsApp -->
+  <a
+    href="https://wa.me/5521980052915?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Agendar avaliação pelo WhatsApp"
+  >
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      // Fallback limpo para foto do consultorio
+      var frame = document.getElementById('clinicFrame');
+      var photo = document.getElementById('clinicPhoto');
+
+      if (frame && photo) {
+        var rawSrc = (photo.getAttribute('src') || '').trim();
+        var isPlaceholder = !rawSrc || rawSrc.indexOf('{{') !== -1;
+
+        if (isPlaceholder) {
+          frame.classList.remove('has-photo');
+        } else {
+          photo.addEventListener('load', function () {
+            if (photo.naturalWidth > 0) {
+              frame.classList.add('has-photo');
+            }
+          });
+          photo.addEventListener('error', function () {
+            frame.classList.remove('has-photo');
+          });
+          if (photo.complete && photo.naturalWidth > 0) {
+            frame.classList.add('has-photo');
+          }
+        }
+      }
+
+      // Scroll reveal suave
+      var reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(
+          function (entries, obs) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -24px 0px' }
+        );
+
+        reveals.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        reveals.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+    })();
+  </script>
+
+  <script>
+    (function(){
+      document.querySelectorAll('.reviews-grid,.services-grid').forEach(function(g){
+        g.classList.add('stagger');
+        Array.prototype.forEach.call(g.children,function(el,i){el.style.transitionDelay=(i*90)+'ms';});
+        if(!('IntersectionObserver' in window)){g.classList.add('is-on');return;}
+        new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){g.classList.add('is-on');o.disconnect();}});},{threshold:0.1}).observe(g);
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>The Cut House Barbearia — Barbearia em Centro, Petrópolis - RJ</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-primary: #121212;
+      --bg-secondary: #241E14;
+      --surface-alt: #1B1813;
+      --accent-color: #C8892B;
+      --text-primary: #F5F5F4;
+      --text-secondary: #A8A29E;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      padding-bottom: 84px;
+    }
+
+    h1, h2, h3, h4, h5, h6,
+    .brand-name,
+    .section-eyebrow {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-style: normal;
+      letter-spacing: 0.025em;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+
+    /* Barra fixa discreta de demonstracao */
+    .demo-bar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: var(--bg-secondary);
+      border-bottom: 1px solid color-mix(in srgb, var(--text-primary) 10%, transparent);
+      padding: 8px 16px;
+      text-align: center;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      color: var(--text-secondary);
+    }
+
+    .demo-bar strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    /* Header minimalista */
+    .site-header {
+      border-bottom: 1px solid color-mix(in srgb, var(--text-primary) 8%, transparent);
+      background-color: var(--bg-primary);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 64px;
+    }
+
+    .brand-name {
+      font-size: 20px;
+      line-height: 1.1;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      background-color: var(--bg-secondary);
+      border: 1px solid color-mix(in srgb, var(--accent-color) 45%, transparent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-color);
+      flex-shrink: 0;
+    }
+
+    /* Botoes */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-radius: 6px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 600;
+      font-size: 14px;
+      line-height: 1;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color 180ms ease, border-color 180ms ease, transform 160ms ease, color 180ms ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-header {
+      padding: 10px 14px;
+      font-size: 13px;
+      background-color: var(--bg-secondary);
+      color: var(--text-primary);
+      border-color: color-mix(in srgb, var(--text-primary) 14%, transparent);
+    }
+
+    .btn-header:hover {
+      border-color: var(--accent-color);
+      color: var(--accent-color);
+    }
+
+    .btn-primary {
+      width: 100%;
+      padding: 16px 22px;
+      font-size: 15px;
+      background-color: var(--accent-color);
+      color: var(--bg-primary);
+      font-weight: 700;
+    }
+
+    .btn-primary:hover {
+      background-color: color-mix(in srgb, var(--accent-color) 88%, var(--text-primary));
+    }
+
+    .btn-secondary {
+      width: 100%;
+      padding: 14px 20px;
+      font-size: 14px;
+      background-color: transparent;
+      color: var(--text-primary);
+      border-color: color-mix(in srgb, var(--text-primary) 18%, transparent);
+    }
+
+    .btn-secondary:hover {
+      background-color: color-mix(in srgb, var(--text-primary) 6%, transparent);
+      border-color: color-mix(in srgb, var(--text-primary) 35%, transparent);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 40px 0 44px;
+      border-bottom: 1px solid color-mix(in srgb, var(--text-primary) 8%, transparent);
+    }
+
+    .location-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 6px;
+      background-color: var(--bg-secondary);
+      border: 1px solid color-mix(in srgb, var(--accent-color) 35%, transparent);
+      color: var(--accent-color);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero-title {
+      font-size: clamp(36px, 9.5vw, 56px);
+      line-height: 1.04;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      margin-bottom: 16px;
+      max-width: 14ch;
+    }
+
+    .hero-subtitle {
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text-secondary);
+      max-width: 48ch;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 380px;
+    }
+
+    .hero-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    .hero-meta-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 6px;
+      background-color: var(--accent-color);
+      flex-shrink: 0;
+    }
+
+    /* Secoes gerais */
+    .section {
+      padding: 44px 0;
+      border-bottom: 1px solid color-mix(in srgb, var(--text-primary) 8%, transparent);
+    }
+
+    .section-header {
+      margin-bottom: 24px;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent-color);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: clamp(26px, 6.5vw, 34px);
+      line-height: 1.12;
+      text-transform: uppercase;
+      color: var(--text-primary);
+    }
+
+    /* Prova Social Google */
+    .google-summary {
+      background-color: var(--bg-secondary);
+      border: 1px solid color-mix(in srgb, var(--text-primary) 10%, transparent);
+      border-radius: 6px;
+      padding: 18px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .stars-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: var(--accent-color);
+    }
+
+    .google-score-text {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .review-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid color-mix(in srgb, var(--text-primary) 8%, transparent);
+      border-radius: 6px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .review-quote {
+      font-size: 14px;
+      line-height: 1.65;
+      color: var(--text-primary);
+    }
+
+    .review-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid color-mix(in srgb, var(--text-primary) 7%, transparent);
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .review-author {
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    /* Servicos */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .service-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid color-mix(in srgb, var(--text-primary) 8%, transparent);
+      border-radius: 6px;
+      padding: 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      transition: border-color 180ms ease;
+    }
+
+    .service-card:hover {
+      border-color: color-mix(in srgb, var(--accent-color) 45%, transparent);
+    }
+
+    .service-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 6px;
+      background-color: var(--bg-primary);
+      border: 1px solid color-mix(in srgb, var(--accent-color) 30%, transparent);
+      color: var(--accent-color);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .service-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .service-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .service-name {
+      font-size: 18px;
+      line-height: 1.2;
+      text-transform: uppercase;
+      color: var(--text-primary);
+    }
+
+    .service-index {
+      font-family: 'Oswald', sans-serif;
+      font-size: 12px;
+      color: var(--text-secondary);
+      letter-spacing: 0.08em;
+      user-select: none;
+    }
+
+    .service-desc {
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+    }
+
+    /* Espaco / Ambiente */
+    .space-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      min-height: 220px;
+      background-color: var(--bg-secondary);
+      border: 1px solid color-mix(in srgb, var(--text-primary) 12%, transparent);
+      border-radius: 6px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .space-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .space-fallback {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 28px 24px;
+      background-color: var(--bg-secondary);
+      gap: 12px;
+    }
+
+    .space-fallback-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 6px;
+      border: 1px dashed color-mix(in srgb, var(--accent-color) 55%, transparent);
+      color: var(--accent-color);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .space-fallback-text {
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--text-secondary);
+      max-width: 34ch;
+    }
+
+    .space-fallback-text strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .space-frame.has-photo .space-fallback {
+      display: none;
+    }
+
+    .space-frame:not(.has-photo) .space-photo {
+      display: none;
+    }
+
+    /* Localizacao e Horarios */
+    .location-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid color-mix(in srgb, var(--text-primary) 10%, transparent);
+      border-radius: 6px;
+      padding: 22px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .info-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 6px;
+      background-color: var(--bg-primary);
+      border: 1px solid color-mix(in srgb, var(--text-primary) 10%, transparent);
+      color: var(--accent-color);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .info-label {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-secondary);
+      margin-bottom: 3px;
+    }
+
+    .info-value {
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .location-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-top: 4px;
+    }
+
+    /* Footer minimalista */
+    .site-footer {
+      padding: 28px 0 16px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    /* Botao flutuante WhatsApp (canto inferior direito, border-radius 6px) */
+    .whatsapp-float {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 45;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 14px;
+      border-radius: 6px;
+      background-color: var(--accent-color);
+      color: var(--bg-primary);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      border: 1px solid color-mix(in srgb, var(--bg-primary) 25%, transparent);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      transition: transform 180ms ease, background-color 180ms ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: translateY(-2px);
+      background-color: color-mix(in srgb, var(--accent-color) 88%, var(--text-primary));
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 420ms ease, transform 420ms ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .btn,
+      .whatsapp-float {
+        transition: none;
+      }
+    }
+
+    /* Breakpoints maiores (tablet e desktop) */
+    @media (min-width: 640px) {
+      .hero {
+        padding: 64px 0 68px;
+      }
+
+      .section {
+        padding: 60px 0;
+      }
+
+      .reviews-grid,
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+
+      .google-summary {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .location-actions {
+        flex-direction: row;
+      }
+
+      .location-actions .btn {
+        width: auto;
+        flex: 1;
+      }
+    }
+  </style>
+
+  <style id="ajustes-6030">
+    /* 60-30-10: secoes alternadas usam a superficie (30%) com tom da marca */
+    .demo-bar{background-color:color-mix(in srgb,var(--bg-secondary) 78%,transparent)!important;
+      -webkit-backdrop-filter:saturate(140%) blur(10px);backdrop-filter:saturate(140%) blur(10px)}
+    main > section.section:nth-of-type(odd){background-color:var(--surface-alt)}
+    main > section.section:nth-of-type(odd) [class*="-card"],
+    main > section.section:nth-of-type(odd) .google-summary{background-color:var(--bg-primary)}
+    .hero{position:relative}
+    .hero::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:72px;background:var(--accent-color);
+      margin-left:max(20px,calc((100% - 1040px)/2 + 20px));border-radius:4px}
+    h1,h2,h3,h4,h5,h6{font-style:normal!important;user-select:none;-webkit-user-select:none}
+    /* animacoes leves */
+    @keyframes heroIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    .hero .container > *{animation:heroIn 560ms cubic-bezier(.2,.7,.2,1) both}
+    .hero .container > *:nth-child(2){animation-delay:80ms}
+    .hero .container > *:nth-child(3){animation-delay:160ms}
+    .hero .container > *:nth-child(4){animation-delay:240ms}
+    .stagger > *{opacity:0;transform:translateY(12px);transition:opacity 480ms ease,transform 480ms ease,border-color 180ms ease,box-shadow 220ms ease}
+    .is-visible .stagger > *, .stagger.is-on > *{opacity:1;transform:none}
+    .review-card,.service-card{transition:transform 220ms ease,box-shadow 220ms ease,border-color 180ms ease}
+    .review-card:hover,.service-card:hover{transform:translateY(-3px);box-shadow:0 10px 26px color-mix(in srgb,var(--text-primary) 10%,transparent)}
+    .btn-primary,.whatsapp-float{transition:transform 180ms ease,background-color 180ms ease,box-shadow 220ms ease}
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px color-mix(in srgb,var(--accent-color) 30%,transparent)}
+    @keyframes waIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+    .whatsapp-float{animation:waIn 420ms ease 900ms both}
+    .horario-linhas{display:block}
+    @media (prefers-reduced-motion:reduce){
+      .hero .container > *,.whatsapp-float{animation:none}
+      .stagger > *{opacity:1;transform:none;transition:none}
+      .review-card:hover,.service-card:hover,.btn-primary:hover{transform:none}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Barra fixa discreta de demonstracao -->
+  <div class="demo-bar" role="status">
+    Prévia exclusiva desenvolvida para <strong>The Cut House Barbearia</strong> • Versão de Demonstração
+  </div>
+
+  <!-- 1. Header minimalista -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand-name" aria-label="The Cut House Barbearia">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="6" cy="6" r="3"></circle>
+            <circle cx="6" cy="18" r="3"></circle>
+            <line x1="20" y1="4" x2="8.12" y2="15.88"></line>
+            <line x1="14.47" y1="14.48" x2="20" y2="20"></line>
+            <line x1="8.12" y1="8.12" x2="12" y2="12"></line>
+          </svg>
+        </span>
+        <span>The Cut House Barbearia</span>
+      </a>
+
+      <a href="https://wa.me/5524999015130?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" class="btn btn-header">
+        Agendar
+      </a>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- 2. Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="location-badge">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span>Centro • Petrópolis - RJ</span>
+        </div>
+
+        <h1 class="hero-title">Precisão no corte. Respeito ao seu tempo.</h1>
+        <p class="hero-subtitle">Barbearia em Centro, Petrópolis, com nota 5,0 no Google. Escolha seu horário e agende direto pelo WhatsApp.</p>
+
+        <div class="hero-actions">
+          <a href="https://wa.me/5524999015130?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            <span>Agendar pelo WhatsApp</span>
+          </a>
+          <div class="hero-meta">
+            <span class="hero-meta-dot" aria-hidden="true"></span>
+            <span>Atendimento com horário marcado em Centro</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Prova Social Google -->
+    <section class="section reveal" aria-labelledby="titulo-avaliacoes">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Avaliações Verificadas</span>
+          <h2 id="titulo-avaliacoes" class="section-title">Quem corta aqui, volta</h2>
+        </div>
+
+        <div class="google-summary">
+          <div class="stars-row" aria-label="5 de 5 estrelas">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="google-score-text">&#9733; 5,0 no Google</p>
+        </div>
+
+        
+      </div>
+    </section>
+
+    <!-- 4. Servicos -->
+    
+
+    <!-- 5. Espaco / Ambiente -->
+    <section class="section reveal" id="ambiente" aria-labelledby="titulo-ambiente">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">O Espaço</span>
+          <h2 id="titulo-ambiente" class="section-title">Ambiente preparado para receber bem</h2>
+        </div>
+
+        <div class="space-frame" id="spaceFrame">
+          <img
+            id="spacePhoto"
+            class="space-photo"
+            src=""
+            alt="Ambiente interno da The Cut House Barbearia"
+            loading="lazy"
+          >
+          <div class="space-fallback" aria-live="polite">
+            <span class="space-fallback-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                <polyline points="21 15 16 10 5 21"></polyline>
+              </svg>
+            </span>
+            <p class="space-fallback-text">
+              Espaço reservado para mostrar o ambiente da <strong>The Cut House Barbearia</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Localizacao e Horarios -->
+    <section class="section reveal" id="localizacao" aria-labelledby="titulo-localizacao">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Localização e Horários</span>
+          <h2 id="titulo-localizacao" class="section-title">Visite a The Cut House Barbearia</h2>
+        </div>
+
+        <div class="location-card">
+          <div class="info-list">
+            <div class="info-item">
+              <span class="info-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <div>
+                <span class="info-label">Endereço</span>
+                <p class="info-value">Travessa Crystal - Rua do Imperador, 1008 - Lj 07 - Centro, Petrópolis - RJ, 25620-001</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </span>
+              <div>
+                <span class="info-label">Horário de Funcionamento</span>
+                <p class="info-value">Seg-Sex 09:00–20:00<br>Sáb 09:00–18:00<br>Dom Fechado</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="location-actions">
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=The%20Cut%20House%20Barbearia%2C%20Travessa%20Crystal%20-%20Rua%20do%20Imperador%2C%201008%20-%20Lj%2007%20-%20Centro%2C%20Petr%C3%B3polis%20-%20RJ%2C%2025620-001" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+              </svg>
+              <span>Traçar Rota no Google Maps</span>
+            </a>
+
+            <a href="https://wa.me/5524999015130?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              <span>Agendar pelo WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>The Cut House Barbearia • Centro, Petrópolis - RJ</p>
+    </div>
+  </footer>
+
+  <!-- 7. Botao flutuante discreto de WhatsApp -->
+  <a
+    href="https://wa.me/5524999015130?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Agendar horário pelo WhatsApp"
+  >
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      // Fallback elegante para a foto do ambiente (quando URL e placeholder ou falha ao carregar)
+      var frame = document.getElementById('spaceFrame');
+      var photo = document.getElementById('spacePhoto');
+
+      if (frame && photo) {
+        var rawSrc = (photo.getAttribute('src') || '').trim();
+        var isPlaceholder = !rawSrc || rawSrc.indexOf('{{') !== -1;
+
+        if (isPlaceholder) {
+          frame.classList.remove('has-photo');
+        } else {
+          photo.addEventListener('load', function () {
+            if (photo.naturalWidth > 0) {
+              frame.classList.add('has-photo');
+            }
+          });
+          photo.addEventListener('error', function () {
+            frame.classList.remove('has-photo');
+          });
+          if (photo.complete && photo.naturalWidth > 0) {
+            frame.classList.add('has-photo');
+          }
+        }
+      }
+
+      // Scroll reveal leve com IntersectionObserver
+      var reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(
+          function (entries, obs) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -24px 0px' }
+        );
+
+        reveals.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        reveals.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+    })();
+  </script>
+
+  <script>
+    (function(){
+      document.querySelectorAll('.reviews-grid,.services-grid').forEach(function(g){
+        g.classList.add('stagger');
+        Array.prototype.forEach.call(g.children,function(el,i){el.style.transitionDelay=(i*90)+'ms';});
+        if(!('IntersectionObserver' in window)){g.classList.add('is-on');return;}
+        new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){g.classList.add('is-on');o.disconnect();}});},{threshold:0.1}).observe(g);
+      });
+    })();
+  </script>
+</body>
+</html>
